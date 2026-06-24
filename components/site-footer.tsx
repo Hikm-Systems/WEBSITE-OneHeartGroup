@@ -134,9 +134,17 @@ export default function SiteFooter() {
         </div>
 
         {/* Divider + copyright */}
-        <div className="mt-12 border-t border-divider pt-8 text-center text-sm text-text-tertiary">
-          &copy; {new Date().getFullYear()} {siteConfig.name}. All rights
-          reserved.
+        <div className="mt-12 flex flex-col items-center gap-2 border-t border-divider pt-8 text-center text-sm text-text-tertiary sm:flex-row sm:justify-between">
+          <p>
+            &copy; {new Date().getFullYear()} {siteConfig.name}. All rights
+            reserved.
+          </p>
+          <a
+            href="/privacy"
+            className="transition-colors hover:text-text-primary"
+          >
+            Privacy Policy
+          </a>
         </div>
       </div>
     </footer>
